@@ -1,68 +1,59 @@
 # ShelterPortal | Animal Shelter & Adoption Management System
 
-**Jiayi Chen · University of Queensland · BISM7255 A1 & A2 · 2026**
+**Jiayi Chen · The University of Queensland · BISM7255 A1 & A2 · 2026**
 
-**A1:** two-person requirements and UML modelling project. **A2:** individual Softr application prototype and reflection.
+A1: two-person systems analysis and UML design project. A2: individual Softr application prototype and reflection.
 
-How can a shelter translate animal intake, clearance and adoption requirements into a role-based digital workflow that exposes the right records to the right users?
+## My contribution
 
-| UML model families in team design | Prototype role types | Configured animal statuses | Evidence views |
-|:---:|:---:|:---:|:---:|
-| **5** | **5** | **5** | **5** |
+- A1: contributed functional user stories and allocated UML modelling, focusing on animal intake, ownership and suitability assessment, clearance, and lifecycle behaviour.
+- A2: configured the Softr prototype, including animal intake, public listings, veterinary records, adoption applications, reference data and role-specific visibility.
+- Refined related-record mappings, status selectors and permission-aware dashboard configuration, as described in my original reflection.
 
-## 1. My contribution
+## A1 — Original UML design evidence
 
-- A1: contributed functional user stories and allocated use-case, activity, sequence and lifecycle modelling, focusing on animal intake, assessment, ownership clearance and public adoption eligibility.
-- A2: built and refined the individual Softr prototype, configured role permissions and status filters, resolved reference-data relationships and retained the approval checks while updating application-status logic.
+Selected figures from the original joint report. The overall design is collaborative work.
 
-The team's five UML model families were use case, activity, sequence, state and class. The overall joint submission is not claimed as my sole work.
+### System use cases
 
-## 2. From requirements to implementation
+![Original joint use case diagram](assets/uml-use-case.png)
 
-`Intake → Assessment & clearance → Listing review → Current/public listing → Adoption`
+### Animal intake to medical clearance
 
-The conceptual design also considers treatment/reassessment loops, ownership exceptions and unsuitable animals. The prototype uses five status labels: Not Fit, Pre-Listing, Current, Adopted and Removed.
+![Original activity diagram](assets/uml-intake-activity.png)
 
-[Requirements and traceability](docs/REQUIREMENTS.md) · [Selected UML modelling summaries](docs/MODELLING.md)
+![Original sequence diagram part 1](assets/uml-intake-sequence-part-1.png)
 
-## 3. Original individual prototype evidence
+![Original sequence diagram part 2](assets/uml-intake-sequence-part-2.png)
 
-These images are cropped directly from my original A2 recording, not recreated screenshots.
+### Animal lifecycle
 
-### Intake and veterinary clearance
-![Animal intake form](assets/intake-form.jpg)
+![Original animal lifecycle state diagram](assets/uml-animal-lifecycle.png)
 
-![Veterinary clearance queue](assets/veterinary-clearance.jpg)
+## A2 — Original Softr prototype
 
-### Public adoption
-![Current animal listings](assets/public-listings.jpg)
+These screenshots are excerpts from my submitted A2 recording.
 
-![Adoption application form](assets/adoption-form.jpg)
+### Animal intake and veterinary clearance
+
+![Original intake form](assets/intake-form.jpg)
+
+![Original veterinary clearance queue](assets/veterinary-clearance.jpg)
+
+### Public listings and adoption application
+
+![Original animal listings](assets/public-listings.jpg)
+
+![Original adoption application form](assets/adoption-form.jpg)
 
 ### Role-based access
-![Permission denied in Softr preview](assets/access-denied.jpg)
 
-The permission-denied screen is evidence of a historical preview check, not a claim that all production access rules were independently audited.
+![Original Softr role preview](assets/access-denied.jpg)
 
-## 4. Systems analysis in practice
+The individual reflection documents how reference-data options, dashboard visibility and existing application approval checks were configured.
 
-| Design issue | Configuration decision |
-|---|---|
-| Inconsistent dropdown sources | Link maintained option records, filter Active choices for new submissions, retain historical selections |
-| Role-specific dashboard errors | Align component visibility with underlying record-access permissions |
-| Status changes and approval logic | Use related status records without dropping suitability, reference or compatibility checks |
+## Evidence
 
-These decisions are documented in my original individual reflection.
+[Original source index](docs/EVIDENCE.md) · [Recording excerpt timestamps](evidence/prototype-evidence.json)
 
-## 5. Interactive rule demonstration
-
-[Download the repository](https://github.com/Jenny-624/animal-shelter-management/archive/refs/heads/main.zip), then open [demo/index.html](demo/index.html) locally. Explore roles, public listing visibility, intake, veterinary clearance and adoption approval checks using fictional animal records.
-
-This is portfolio-added illustrative code, **not an exported version of the original Softr app** and not a production authentication system. It runs offline.
-
-- [Rule code](demo/rules.js)
-- [Automated tests](tests/rules.test.js)
-- [Original evidence index](docs/EVIDENCE.md)
-- [Reproduction limitations](docs/REVIEW.md)
-
-The native joint EA model and assignment report, full recorded video and original reflection remain private; joint source release requires appropriate collaborator permission. No live service, verified deployment or production security is claimed.
+The joint Enterprise Architect source, full report, full recording and reflection remain private. The evidence shows the coursework prototype, not a production deployment.

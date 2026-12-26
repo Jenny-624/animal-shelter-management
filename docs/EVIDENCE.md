@@ -1,10 +1,18 @@
-# Evidence & attribution
+# Evidence and attribution
 
-- [Intake form](../assets/intake-form.jpg), [permission denial](../assets/access-denied.jpg), [vet queue](../assets/veterinary-clearance.jpg), [public listings](../assets/public-listings.jpg), [application form](../assets/adoption-form.jpg): original screen-recording excerpts from the individual A2 submission; framing excludes browser/account metadata.
-- [Evidence timestamps](../evidence/prototype-evidence.json): approximate source-video locations.
-- [Requirements and rule traceability](REQUIREMENTS.md): portfolio summary of original coursework and individual reflection.
-- [Modelling summaries](MODELLING.md): portfolio-added diagrams, not original team source.
-- [Offline demo](../demo/index.html): portfolio-added interactive illustration, with fictional animals and no connection to Softr.
-- [Rule implementation](../demo/rules.js) and [tests](../tests/rules.test.js): portfolio-added code illustrating the documented requirements.
+## A1: original joint report
 
-The original full recording, team EA model, joint assignment report and reflection document are retained privately. No collaborator names, student identifiers, live application URL, credentials or entire assignment materials are published. The submitted group design is credited as collaborative work; no sole authorship of that submission or production deployment is implied. Obtain collaborator approval before releasing raw joint artifacts.
+| Figure | Original report page |
+|---|---:|
+| System use case diagram | 14 |
+| Animal intake to medical clearance activity diagram | 15 |
+| Animal intake to medical clearance sequence diagram | 18–19 |
+| Animal lifecycle state diagram | 22 |
+
+The images are extracted directly from the submitted joint report, not redrawn. A1 is collaborative work.
+
+## A2: original individual submission
+
+The five Softr screenshots are excerpts of the original individual recording. See [timestamps](../evidence/prototype-evidence.json). The configuration decisions described in the README are drawn from the submitted individual reflection.
+
+The full joint EA model, report, video and reflection are not distributed here.
