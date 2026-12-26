@@ -1,0 +1,7 @@
+const test=require("node:test"), assert=require("node:assert/strict"), R=require("../demo/rules");
+test("only Current is public",()=>{for(const status of R.statuses)assert.equal(R.publicListing({status}),status==="Current")});
+test("medical access separates read and edit",()=>{assert.equal(R.medicalAccess("Veterinarian"),"edit");assert.equal(R.medicalAccess("Administrator"),"edit");assert.equal(R.medicalAccess("Staff"),"view");assert.equal(R.medicalAccess("Adopter"),"none");assert.equal(R.medicalAccess("Animal Control Officer"),"none")});
+test("officer can intake but cannot review",()=>{assert.ok(R.canIntake("Animal Control Officer"));assert.ok(!R.canReview("Animal Control Officer"))});
+test("clearance and publishing enforce illustrative role and status guards",()=>{assert.equal(R.nextStatus("Staff",{status:"Not Fit"},"clear"),"Not Fit");assert.equal(R.nextStatus("Veterinarian",{status:"Not Fit"},"clear"),"Pre-Listing");assert.equal(R.nextStatus("Veterinarian",{status:"Pre-Listing"},"publish"),"Pre-Listing");assert.equal(R.nextStatus("Staff",{status:"Pre-Listing"},"publish"),"Current")});
+test("approval requires role and all three checks",()=>{const checks={suitability:true,references:true,compatibility:true};assert.ok(R.canApprove("Staff",checks));assert.ok(!R.canApprove("Adopter",checks));assert.ok(!R.canApprove("Staff",{...checks,references:false}))});
+test("retired options excluded from new forms",()=>{assert.deepEqual(R.availableOptions([{label:"House",active:true},{label:"Studio",active:false}]),[{label:"House",active:true}])});

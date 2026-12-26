@@ -1,0 +1,11 @@
+{
+  "project": "BISM7255 A2 individual Softr prototype",
+  "screenshots": [
+    {"file":"assets/intake-form.jpg","timestamp_seconds":6,"feature":"Animal intake form"},
+    {"file":"assets/access-denied.jpg","timestamp_seconds":54,"feature":"Native permission denial"},
+    {"file":"assets/veterinary-clearance.jpg","timestamp_seconds":78,"feature":"Veterinary clearance queue"},
+    {"file":"assets/public-listings.jpg","timestamp_seconds":174,"feature":"Public Current-only animal cards"},
+    {"file":"assets/adoption-form.jpg","timestamp_seconds":186,"feature":"Adoption application form"}
+  ],
+  "provenance":"Cropped frames of the student's individual submitted screen recording, excluding browser/account metadata. These are historical prototype previews, not production security evidence."
+}
